@@ -1,0 +1,4 @@
+SAMPLE 5 AUTHENTICATION (LOOCV)
+Verdict: FAIL
+Match Confidence: 3.3557%
+Validation Mode: Leave-One-Out Cross-Validation

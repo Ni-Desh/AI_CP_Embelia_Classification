@@ -1,0 +1,16 @@
+
+==================================================
+BHIDE FOUNDATION: BOTANICAL AUTHENTICATION REPORT
+==================================================
+Sample ID      : BATCH-2026-002
+Status         : PASS
+Classification : AUTHENTIC VIDANGA
+
+TECHNICAL ANALYSIS:
+- Reference Species : Embelia ribes (Vidanga)
+- Tested Species    : Embelia ribes
+- Spectral Distance : 5.5885
+- Quality Limit     : 8.3827
+
+REMARK: Match found. Distance: 5.59 (Within limit of 8.38)
+==================================================

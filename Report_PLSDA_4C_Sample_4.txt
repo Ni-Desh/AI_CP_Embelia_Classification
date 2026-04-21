@@ -1,0 +1,18 @@
+
+==================================================
+BHIDE FOUNDATION: HIGH-SENSITIVITY ANALYSIS
+==================================================
+METHOD          : PLS-DA (4 Components)
+SAMPLE ID       : UV-SENS-004
+--------------------------------------------------
+VERDICT         : FAIL
+MATCH CONFIDENCE: 0.0000%
+--------------------------------------------------
+QUALITY METRICS (4-DIMENSIONAL):
+- F1-Score      : 1.00
+- Recall Rate   : 1.00
+- Detection Acc : 100.0%
+
+REMARK: This model uses 4 Latent Variables to detect 
+trace-level chemical variations.
+==================================================

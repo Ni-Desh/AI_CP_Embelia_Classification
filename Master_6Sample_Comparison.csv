@@ -1,0 +1,8 @@
+Algorithm,S1 Match (%),S2 Match (%),S3 Match (%),S4 Match (%),S5 Match (%),S6 Match (%),Accuracy,Recall,F1-Score
+PLS-DA (6 LVs),Missing,Missing,Missing,Missing,Missing,Missing,N/A,N/A,N/A
+PLS-DA (4 LVs),Missing,Missing,Missing,Missing,Missing,Missing,N/A,N/A,N/A
+PLS-DA (3 LVs),Missing,Missing,Missing,Missing,Missing,Missing,N/A,N/A,N/A
+PLS-DA (70-30 Split),N/A,N/A,N/A,N/A,N/A,N/A,100.0,1.00,1.00
+SVM (70-30 Split),N/A,N/A,N/A,N/A,N/A,N/A,100.0,1.00,1.00
+PLS-DA (LOOCV),96.3799%,95.4179%,98.1833%,24.3262%,3.3557%,0.0000%,1.0000,1.0000,1.0000
+SVM (LOOCV),73.6140%,78.2158%,76.2582%,34.1238%,12.4450%,9.5307%,100.0,1.0000,1.0000

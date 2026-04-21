@@ -1,0 +1,20 @@
+
+==================================================
+BHIDE FOUNDATION: PLS-DA VALIDATED REPORT
+==================================================
+Algorithm       : PLS-DA (Partial Least Squares)
+Latent Vars     : 3 Components
+Validation      : 70/30 Train-Test Split
+Sample ID       : BATCH-PLS-VALID-6
+--------------------------------------------------
+VERDICT         : FAIL
+MATCH CONFIDENCE: 0.0000%
+--------------------------------------------------
+VALIDATION METRICS (HELD-OUT DATA):
+- Test Accuracy : 100.0%
+- Recall        : 1.00
+- F1-Score      : 1.00
+
+REMARK: This score is calculated using a model 
+validated on independent test samples.
+==================================================

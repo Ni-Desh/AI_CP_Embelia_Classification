@@ -1,0 +1,16 @@
+
+==================================================
+BHIDE FOUNDATION: BOTANICAL AUTHENTICATION REPORT
+==================================================
+Sample ID      : BATCH-2026-006
+Status         : FAIL
+Classification : ADULTERATED / UNKNOWN
+
+TECHNICAL ANALYSIS:
+- Reference Species : Embelia ribes (Vidanga)
+- Tested Species    : Embelia Tsjeriam cottom
+- Spectral Distance : 44.2998
+- Quality Limit     : 8.3827
+
+REMARK: Anomaly detected! Distance: 44.30 (Exceeds limit of 8.38)
+==================================================

@@ -1,0 +1,22 @@
+
+==================================================
+BHIDE FOUNDATION: PLS-DA AUTHENTICATION REPORT
+==================================================
+Algorithm       : PLS-DA (Supervised Learning)
+Components      : 6 Latent Variables
+Sample ID       : BATCH-2026-PLS-2
+--------------------------------------------------
+VERDICT         : PASS
+CLASSIFICATION  : AUTHENTIC VIDANGA
+MATCH CONFIDENCE: 100.00%
+--------------------------------------------------
+MODEL PERFORMANCE (BATCH):
+- System Accuracy : 100.0%
+- F1-Confidence   : 1.00
+- Recall Rate     : 1.00
+
+TECHNICAL REMARK: 
+The sample was compared against the 6-component 
+chemometric model. Match scores above 85% are 
+classified as Authentic Vidanga.
+==================================================

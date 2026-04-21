@@ -1,0 +1,4 @@
+SAMPLE 1 AUTHENTICATION (LOOCV)
+Verdict: PASS
+Match Confidence: 96.3799%
+Validation Mode: Leave-One-Out Cross-Validation

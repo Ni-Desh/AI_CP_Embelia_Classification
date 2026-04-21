@@ -1,0 +1,6 @@
+SVM AUTHENTICATION (LOOCV VALIDATED)
+------------------------------------
+Sample ID: UV-SVM-4
+Verdict: FAIL
+Match Confidence: 34.1238%
+Validated Accuracy: 100.0%

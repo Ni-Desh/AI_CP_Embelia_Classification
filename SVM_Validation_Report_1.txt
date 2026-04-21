@@ -1,0 +1,19 @@
+
+==================================================
+BHIDE FOUNDATION: VALIDATED AUTHENTICATION REPORT
+==================================================
+Algorithm       : Support Vector Machine (SVM)
+Validation      : 70/30 Train-Test Split
+Sample ID       : UV-SVM-BATCH-1
+--------------------------------------------------
+VERDICT         : PASS
+MATCH CONFIDENCE: 77.4565%
+--------------------------------------------------
+METRICS ON UNSEEN TEST DATA:
+- Validation Accuracy : 100.0%
+- Recall (Fake Detection): 1.00
+- F1-Score            : 1.00
+
+REMARK: This sample was verified using a model 
+independently validated on held-out test data.
+==================================================
